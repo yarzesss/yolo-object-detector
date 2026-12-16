@@ -1,0 +1,18 @@
+{
+  "model": "yolov8n.pt",
+  "epochs": 15,
+  "imgsz": 416,
+  "batch": 8,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "device": "cpu",
+  "duration_sec": 452.0,
+  "weights": "/home/claude/work/project/yolo-object-detector/outputs/runs/yolov8n_custom/weights/best.pt",
+  "metrics": {
+    "metrics/precision(B)": 0.6938,
+    "metrics/recall(B)": 0.5495,
+    "metrics/mAP50(B)": 0.6285,
+    "metrics/mAP50-95(B)": 0.4518,
+    "fitness": 0.4518
+  }
+}
