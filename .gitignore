@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/runs/
+outputs/detect/
+*.pt
+!yolov8n.pt
+datasets/
